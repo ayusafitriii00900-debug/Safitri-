@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayu Safitri - Curriculum Vitae</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #525659;
+            color: #2c3e50;
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .cv-container {
+            width: 100%;
+            max-width: 800px;
+            background: #ffffff;
+            padding: 40px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            position: relative;
+        }
+
+        /* Header / Bagian Atas */
+        .header {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #1f3b64;
+            padding-bottom: 20px;
+        }
+
+        .avatar-box {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            border: 3px solid #1f3b64;
+            overflow: hidden;
+            flex-shrink: 0;
+            background-color: #f0f0f0;
+        }
+
+        .avatar-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .profile-title h1 {
+            font-size: 28px;
+            color: #1f3b64;
+            letter-spacing: 1px;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+        }
+
+        .profile-title p {
+            font-size: 16px;
+            color: #555;
+            font-weight: 600;
+        }
+
+        /* Layout 2 Kolom */
+        .main-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+
+        .section-title {
+            font-size: 16px;
+            color: #1f3b64;
+            border-bottom: 1px solid #1f3b64;
+            padding-bottom: 5px;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .content-block {
+            margin-bottom: 20px;
+        }
+
+        p, li {
+            font-size: 13px;
+            line-height: 1.5;
+            color: #333;
+        }
+
+        ul {
+            padding-left: 18px;
+        }
+
+        li {
+            margin-bottom: 4px;
+        }
+
+        .contact-list p {
+            margin-bottom: 6px;
+            font-size: 13px;
+        }
+
+        .item-row {
+            margin-bottom: 10px;
+        }
+
+        .item-row strong {
+            display: block;
+            color: #1f3b64;
+            font-size: 13px;
+        }
+
+        .item-row span {
+            font-size: 12px;
+            color: #666;
+        }
+
+        @media (max-width: 768px) {
+            .header {
+                flex-direction: column;
+                text-align: center;
+            }
+            .main-grid {
+                grid-template-columns: 1fr;
+            }
+            .cv-container {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="cv-container">
+    <!-- Header dengan Foto Asli Kamu -->
+    <div class="header">
+        <div class="avatar-box">
+            <a href="https://ibb.co.com/VYQtVt7x">
+              <img src="https://i.ibb.co.com/VYQtVt7x/1234.jpg" alt="1234" border="0"></a>" alt="Ayu Safitri">
+        </div>
+        <div class="profile-title">
+            <h1>AYU SAFITRI</h1>
+            <p>Rekayasa Perangkat Lunak</p>
+        </div>
+    </div>
+
+    <!-- Konten Utama 2 Kolom -->
+    <div class="main-grid">
+        <!-- Kolom Kiri -->
+        <div>
+            <div class="content-block">
+                <h2 class="section-title">Kontak</h2>
+                <div class="contact-list">
+                    <p>📧 ayusafitriii00900@gmail.com</p>
+                    <p>📍 Karang Tengah, Dusun 2, Gang Pisang No. 100</p>
+                    <p>📞 0895405013160</p>
+                </div>
+            </div>
+
+            <div class="content-block">
+                <h2 class="section-title">Tentang Saya</h2>
+                <p>
+                    Pelajar SMK Jurusan Rekayasa Perangkat Lunak yang memiliki minat dan pemahaman mendalam di bidang teknologi, pemrograman dasar, serta administrasi perkantoran. Berpengalaman menyelesaikan praktik kerja lapangan (PKL) di lingkungan profesional, terbiasa mengelola tugas administratif, serta memiliki kedisiplinan tinggi, kemampuan adaptasi yang baik, dan keterampilan komunikasi yang efektif.
+                </p>
+            </div>
+
+            <div class="content-block">
+                <h2 class="section-title">Keahlian</h2>
+                <p><strong>Hard Skills :</strong></p>
+                <ul>
+                    <li>pemrograman dan pengembangan web dasar</li>
+                    <li>administrasi dan perkantoran</li>
+                    <li>media dan konten sosial</li>
+                </ul>
+                <p style="margin-top: 8px;"><strong>Soft Skills :</strong></p>
+                <ul>
+                    <li>bertanggung jawab</li>
+                    <li>mampu bekerja sama dengan team</li>
+                    <li>manajemen waktu</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Kolom Kanan -->
+        <div>
+            <div class="content-block">
+                <h2 class="section-title">Pendidikan</h2>
+                <div class="item-row">
+                    <strong>MIN 2 Serdang Bedagai</strong>
+                    <span>2016 - 2021</span>
+                </div>
+                <div class="item-row">
+                    <strong>MTSN Serdang Bedagai</strong>
+                    <span>2021 - 2024</span>
+                </div>
+                <div class="item-row">
+                    <strong>SMK Awal Karya Pembangunan Galang</strong>
+                    <span>2024 - 2027 (Rekayasa Perangkat Lunak)</span>
+                </div>
+            </div>
+
+            <div class="content-block">
+                <h2 class="section-title">Pengalaman</h2>
+                <div class="item-row">
+                    <strong>PT Perkebunan Nusantara (PTPN) IV Regional I Kebun Sarang Giting</strong>
+                    <span>2026</span>
+                    <p style="font-size: 12px; color: #555; margin-top: 4px;">
+                        <strong>magang pengarsipan data</strong><br>
+                        Bertanggung jawab penuh dalam pengelolaan, pencatatan, dan pengarsipan data dokumen fisik maupun digital kantor secara sistematis untuk memudahkan akses dan pencarian berkas. Berkomunikasi dan berkoordinasi secara efektif dengan staf kantor dalam menyelesaikan berbagai tugas administratif perkantoran dengan disiplin dan teliti.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
